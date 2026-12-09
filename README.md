@@ -428,6 +428,7 @@ Downside: No simultaneous sessions local/RDP for same user. Must log out locally
 There's some workarounds (https://c-nergy.be/blog/?p=16698). But we only need remote access anyway (serving VMs).
 I'm not quite sure why one should insist on using Debian. The setup just sucks (vs. Ubuntu). Really gotta love Debian for making this work.
 Update: There's an Ansible playbook for handling this.
+Update: There's a complete setup with Packer going from zero to fully configured VM.
 - Set up VM
   - Set CPU type to host
   - Set QEMU Guest Agent checkbox 
