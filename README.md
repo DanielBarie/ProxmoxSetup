@@ -26,3 +26,6 @@ The [project wiki](https://github.com/DanielBarie/ProxmoxSetup/wiki) contains se
 Review [main.tf](main.tf) and [vars.tf](vars.tf) before provisioning. Adapt examples to your environment, review plans before applying them, and keep real credentials outside version control.
 
 This repository documents an evolving real-world deployment. Historical commands and version-specific workarounds are retained in the wiki; they are not guaranteed to apply to current releases.
+
+## Heads Up
+AI was used to restructure the previous write-up into a wiki.
