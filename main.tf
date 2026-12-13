@@ -1,11 +1,11 @@
 
-terraform {
+erraform {
   required_providers {
     proxmox = {
       #source = "telmate/proxmox"
       #version = "2.9.11"
       source = "telmate/proxmox"
-      version = "3.0.1-rc4"
+      version = "3.0.2-rc04"
       #source = "TheGameProfi/proxmox"
       #version = "2.10.0"
     }
@@ -16,7 +16,7 @@ provider "proxmox" {
   pm_api_token_id = var.token_id
   pm_api_token_secret = var.token_secret
   pm_tls_insecure = true
-  pm_parallel = 2
+  pm_parallel = 1
   pm_log_enable = true
   pm_log_file   = "terraform-plugin-proxmox.log"
   pm_debug      = true
@@ -24,8 +24,7 @@ provider "proxmox" {
     _default    = "debug"
     _capturelog = ""
   }
-}
-resource "proxmox_vm_qemu" "psna-vi-gns3-2024" {
+}resource "proxmox_vm_qemu" "psna-vi-gns3-2024" {
   name = "psna-vi-gns3-2024-studvm-${count.index + 1}"
   count = 41
   #count = 2
